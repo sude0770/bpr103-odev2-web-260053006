@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Golden Hour | Menü</title>
+    <script type="module" crossorigin src="./menu-CcyiXOME.js"></script>
+    <link rel="modulepreload" crossorigin href="./ortak-LYEkcirE.js">
+    <link rel="stylesheet" crossorigin href="./ortak-BsuWnR6O.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="index.html" aria-label="Golden Hour ana sayfa"
+        ><span class="brand-mark" aria-hidden="true"
+          ><span class="brand-sun"></span
+          ><span class="brand-horizon"></span></span
+        ><span class="brand-type"
+          ><span class="brand-name">Golden <em>Hour</em></span
+          ><span class="brand-subtitle">BEACH CAFÉ · ALANYA</span></span
+        ></a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="nav">
+        ☰ Menü
+      </button>
+      <nav id="nav">
+        <a href="index.html">Ana Sayfa</a
+        ><a aria-current="page" href="menu.html">Menü</a
+        ><a href="hakkimizda.html">Hakkımızda</a
+        ><a href="iletisim.html">İletişim</a>
+      </nav>
+      <button id="tema">🌙 Tema</button>
+    </header>
+    <main class="contact-scene menu-scene">
+      <div class="panel menu-panel">
+        <div class="menu-intro">
+          <span class="story-kicker">GOLDEN HOUR • SAHİL LEZZETLERİ</span>
+          <h1 class="page-title">Biraz deniz, biraz lezzet.</h1>
+          <p class="page-title muted">
+            Kahve molasından gün batımı kokteyllerine, keyfine göre seç.
+          </p>
+          <div class="menu-highlights">
+            <span>☀ Gün boyu lezzet</span
+            ><span>☕ Özenle seçilmiş içecekler</span><span>🌊 Sahil ruhu</span>
+          </div>
+        </div>
+        <section aria-label="Menü filtreleri">
+          <form id="ara">
+            <label for="arama">Ürün ara</label>
+            <div class="satir">
+              <input
+                type="search"
+                id="arama"
+                placeholder="Ürün adı veya açıklaması"
+              /><button class="btn">Ara</button>
+            </div>
+          </form>
+          <div class="menu-toolbar">
+            <label
+              ><input type="checkbox" id="sebze" /> Yalnızca vejetaryen</label
+            ><label
+              ><input id="stok" type="checkbox" /> Yalnızca stokta
+              olanlar</label
+            >
+            <button class="reset-button" id="ucuz">Fiyat ↑</button
+            ><button class="reset-button" id="pahali">Fiyat ↓</button
+            ><button class="reset-button" id="temiz">Filtreleri sıfırla</button>
+          </div>
+          <small id="kur"></small><code id="yol"></code>
+          <div
+            id="filtreler"
+            class="filter-buttons"
+            role="group"
+            aria-label="Kategoriler"
+          ></div>
+        </section>
+        <div class="menu-layout">
+          <section>
+            <h2>Lezzetlerimiz <small id="urun-sayisi"></small></h2>
+            <p
+              id="sonuc-bilgi"
+              class="muted"
+              role="status"
+              aria-live="polite"
+            ></p>
+            <div id="urunler" class="products"></div>
+          </section>
+          <aside class="cart">
+            <h2>Sepetim <span id="sepet-adet">0</span></h2>
+            <div id="sepet-listesi"></div>
+            <p>
+              <strong>Toplam: <span id="sepet-toplam">0 TL</span></strong>
+            </p>
+            <p class="muted">Kesin tutar sipariş onayında gösterilir.</p>
+            <button id="sepet-temizle" class="btn" type="button">
+              Sepeti temizle
+            </button>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <footer>BPR103 Ödev 2 | Sude Etyemez | 260053006</footer>
+  </body>
+</html>
