@@ -59,3 +59,31 @@ export function kartlariGoster(liste, kur, ekle) {
     bolum.append(kart);
   }
 }
+
+const durumAdlari = {
+  hazirlaniyor: "Hazırlanıyor",
+  hazir: "Hazır",
+  "teslim-edildi": "Teslim edildi",
+};
+
+export function siparisiGoster(alan, s) {
+  const durum = olustur("span", durumAdlari[s.durum] || s.durum, "siparis-durum");
+  durum.dataset.durum = s.durum;
+  alan.replaceChildren(olustur("h3", "Sipariş #" + s.id), durum,
+    olustur("p", "Masa " + s.masaNo));
+  const liste = olustur("ul", "", "siparis-kalemleri");
+  for (const k of s.kalemler) {
+    liste.append(olustur("li", k.adet + " × " + k.ad + " · " + k.araToplam + " TL"));
+  }
+  alan.append(liste, olustur("strong", "Kesin tutar: " + s.toplam + " TL"));
+}
+
+export function hatayiGoster(alan, hata) {
+  alan.replaceChildren(olustur("p", hata.durumKodu ? hata.message :
+    "Sunucuya ulaşılamıyor. Biraz sonra tekrar deneyin.", "siparis-hata"));
+  if (hata.ayrintilar?.length) {
+    const liste = olustur("ul", "", "siparis-hata");
+    for (const metin of hata.ayrintilar) liste.append(olustur("li", metin));
+    alan.append(liste);
+  }
+}

@@ -1094,3 +1094,37 @@ button:disabled {
 .menu-layout > * {
   min-width: 0;
 }
+
+/* Sipariş onayı ve takip alanı */
+.siparis-form, .takip-bolumu {
+  margin-top: 18px;
+  border-top: 1px solid currentColor;
+  padding-top: 14px;
+}
+.siparis-form, #takip-form {
+  display: grid;
+  gap: 8px;
+}
+.siparis-form input, #takip-form input {
+  width: 100%;
+  min-width: 0;
+}
+#siparis-sonuc, #takip-sonuc {
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+}
+.siparis-durum {
+  display: inline-block;
+  border-radius: 12px;
+  padding: 4px 10px;
+  font-size: .86rem;
+  font-weight: 700;
+  background: #ffebc2;
+  color: #824200;
+}
+.siparis-durum[data-durum="hazir"] { background: #d9f7da; color: #245d30; }
+.siparis-durum[data-durum="teslim-edildi"] { background: #d9e8ff; color: #234c84; }
+.siparis-hata { color: #a52b25; }
+.dark .siparis-hata { color: #ffb6af; }
+.siparis-kalemleri, .siparis-hata { padding-left: 20px; }
+.siparis-form p.siparis-hata { padding-left: 0; }

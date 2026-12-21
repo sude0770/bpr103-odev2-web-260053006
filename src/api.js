@@ -20,3 +20,14 @@ export async function menuGetir(f) {
   const anahtar = [f.kategori, f.stokta, f.vejetaryen, f.sirala].join("|");
   return veri.secimler[anahtar].map((id) => veri.menu.find((u) => u.id === id));
 }
+
+export function siparisOlustur(masaNo, kalemler) {
+  return istek("/api/siparisler", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ masaNo, kalemler }),
+  });
+}
+export function siparisiGetir(id) {
+  return istek("/api/siparisler/" + encodeURIComponent(id));
+}

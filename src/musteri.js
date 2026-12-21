@@ -3,6 +3,7 @@ import { menuGetir, istekYolu } from "./api.js";
 import { alan, dugme, kartlariGoster } from "./ekran.js";
 import { kurlariAl } from "./doviz.js";
 import { sepetKur } from "./sepet.js";
+import { siparisKur } from "./siparis.js";
 
 const bos = {
   kategori: "",
@@ -43,7 +44,9 @@ async function yenile() {
         menuGetir(bos),
         kurlariAl(),
       ]);
-      ekle = sepetKur(tamMenu);
+      const sepet = sepetKur(tamMenu);
+      ekle = sepet.ekle;
+      siparisKur(sepet);
       kur = kurlar;
       alan("kur").textContent = kur
         ? "Kur tarihi · " + kur.tarih
