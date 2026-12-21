@@ -17,10 +17,16 @@
 ## Golden Hour • Geliştirme sürümü
 
 Node.js 24 ile iki depoda ayrı terminallerde `npm ci` ve `npm run dev` çalıştırın.
-İlk çalışmada API ve tarayıcıda menü inceleme hazırlanmıştır. Sipariş ve yönetim çalışmaları sürüyor.
+Menü filtreleri, sepet, sipariş onayı ve takip ekranı hazırdır. Yönetim ekranı ve canlı API yayını henüz tamamlanmadı.
 Yayın adresleri hedeftir. Ödev 1 menüsü ve tasarımı temel alınarak dönüşüm, kodlama ve testlerde ChatGPT kullanıldı.
 
 Golden Hour'un dört sayfası Vite ile derlenir. Ürün fotoğrafları temsilidir. Tema, sepet ve rezervasyon örnekleri bu tarayıcıda saklanır.
 Frankfurter v2 belgeleri https://frankfurter.dev/ ve adresi https://api.frankfurter.dev/v2/rates?base=TRY&quotes=EUR,USD
 Yerel API ile tüm filtreler kullanılabilir. Render hazır olduğunda VITE_API_URL değişkenine API adresini atayıp `npm run build` çalıştırın. GitHub Pages kaynağı main /docs.
 API tanımlanmadan yapılan derleme, sunucuda önceden hesaplanan menü sonuçlarını kullanır. Serbest arama canlı API gerektirir.
+
+## Masadan sipariş
+
+Menüdeki ürünleri sepete ekleyip masa numarası girin. Sepet yalnızca ürün numarası ve adedi gönderir. Sunucu güncel fiyatları hesaplar ve sipariş numarası verir. Hata mesajları listelenir; hata olursa sepet silinmez. Başarılı siparişte kullanılan `canvas-confetti` paketi küçük bir kutlama animasyonu gösterir. Son sipariş numarası yerel depoda tutulur.
+
+Yerelde API çalışırken 375px ve 1366px genişliklerinde geçersiz masa numarası, sipariş onayı, takip numarasının saklanması ve bulunamayan sipariş test edildi. API adresi tanımlanmadan GitHub Pages'te yalnızca menü önizlemesi kullanılabilir; sipariş göndermek için Render bağlantısı gerekir.
