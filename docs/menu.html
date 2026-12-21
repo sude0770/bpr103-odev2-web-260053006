@@ -4,9 +4,9 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>Golden Hour | Menü</title>
-    <script type="module" crossorigin src="./menu-CcyiXOME.js"></script>
-    <link rel="modulepreload" crossorigin href="./ortak-LYEkcirE.js">
-    <link rel="stylesheet" crossorigin href="./ortak-BsuWnR6O.css">
+    <script type="module" crossorigin src="./menu-DtvdYyGt.js"></script>
+    <link rel="modulepreload" crossorigin href="./ortak-BPlnK7zm.js">
+    <link rel="stylesheet" crossorigin href="./ortak-BY_5rZTP.css">
   </head>
   <body>
     <header class="site-header">
@@ -93,6 +93,21 @@
             <button id="sepet-temizle" class="btn" type="button">
               Sepeti temizle
             </button>
+            <form id="siparis-form" class="siparis-form" novalidate>
+              <label for="masa-no">Masa numarası (1–30)</label>
+              <input id="masa-no" type="number" min="1" max="30" step="1" placeholder="Örn. 12" required />
+              <button id="siparis-gonder" class="btn" type="submit" disabled>Siparişi gönder</button>
+              <div id="siparis-sonuc" role="status"></div>
+            </form>
+            <section class="takip-bolumu">
+              <h2>Siparişimi takip et</h2>
+              <form id="takip-form" novalidate>
+                <label for="takip-no">Sipariş numarası</label>
+                <input id="takip-no" type="number" min="1" step="1" required />
+                <button id="takip-dugme" class="btn secondary" type="submit">Sorgula</button>
+              </form>
+              <div id="takip-sonuc" role="status"></div>
+            </section>
           </aside>
         </div>
       </div>
