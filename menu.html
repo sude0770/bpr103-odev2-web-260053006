@@ -28,7 +28,9 @@
     </header>
     <main class="contact-scene menu-scene">
       <div class="panel menu-panel">
-        <div class="menu-intro">
+        <div class="gecis"><button id="misafir" aria-controls="musteri">Müşteri</button>
+          <button id="ekip" aria-controls="yonetim">Yönetim</button></div>
+        <div id="musteri"><div class="menu-intro">
           <span class="story-kicker">GOLDEN HOUR • SAHİL LEZZETLERİ</span>
           <h1 class="page-title">Biraz deniz, biraz lezzet.</h1>
           <p class="page-title muted">
@@ -106,6 +108,38 @@
               <div id="takip-sonuc" role="status"></div>
             </section>
           </aside>
+        </div>
+        </div>
+        <div id="yonetim" hidden>
+          <p class="story-kicker">GOLDEN HOUR</p>
+          <h1>Servis ve menü yönetimi</h1>
+          <p id="uyari" role="status"></p>
+          <section id="servis">
+            <h2>Masa siparişleri</h2>
+            <div id="durumlar" class="gecis"></div>
+            <div id="islem" role="status"></div>
+            <div id="siparisler" aria-live="polite"></div>
+          </section>
+          <section>
+            <h2>Menü özeti</h2>
+            <div id="sayilar" role="status"></div>
+            <details><summary>Kategori dağılımı</summary><div id="dagilim"></div></details>
+          </section>
+          <div class="masalar">
+            <section><h2 id="baslik">Ürün ekle</h2>
+              <div id="mesaj" role="status"></div>
+              <form id="kayit" novalidate>
+                <label>Ad<input name="ad" required /></label>
+                <label>Kategori<select name="kategori"></select></label>
+                <label>Fiyat (TL)<input type="number" name="fiyat" required /></label>
+                <label>Açıklama<textarea name="aciklama" rows="2"></textarea></label>
+                <label><input name="stokta" type="checkbox" checked /> Stokta</label>
+                <label><input name="vejetaryen" type="checkbox" /> Vejetaryen</label>
+                <div><button id="kaydet" class="btn">Ekle</button> <button type="reset" class="btn secondary">Vazgeç</button></div>
+              </form>
+            </section>
+            <section><h2>Ürünler</h2><div id="liste" aria-live="polite"></div></section>
+          </div>
         </div>
       </div>
     </main>

@@ -30,3 +30,18 @@ API tanımlanmadan yapılan derleme, sunucuda önceden hesaplanan menü sonuçla
 Menüdeki ürünleri sepete ekleyip masa numarası girin. Sepet yalnızca ürün numarası ve adedi gönderir. Sunucu güncel fiyatları hesaplar ve sipariş numarası verir. Hata mesajları listelenir; hata olursa sepet silinmez. Başarılı siparişte kullanılan `canvas-confetti` paketi küçük bir kutlama animasyonu gösterir. Son sipariş numarası yerel depoda tutulur.
 
 Yerelde API çalışırken 375px ve 1366px genişliklerinde geçersiz masa numarası, sipariş onayı, takip numarasının saklanması ve bulunamayan sipariş test edildi. API adresi tanımlanmadan GitHub Pages'te yalnızca menü önizlemesi kullanılabilir; sipariş göndermek için Render bağlantısı gerekir.
+
+## Golden Hour servis paneli
+
+- Müşteri menüsü 13 kategoride 98 ürünle başlar. Kategori, stok ve fiyat seçimleri bir arada kullanılabilir.
+- Yönetim sekmesinin ilk bölümü masaları durumlarına göre gösterir. Hazırlanan sipariş iptal edilebilir. Hazır sipariş teslim edilebilir.
+- Menü özeti stok değişikliklerini gösterir. Form aynı ürünü düzenlemek, yeni ürün eklemek veya işlemi geri almak için kullanılır.
+- Son açık sekme, tema, sepet ve takip numarası Golden Hour önekli anahtarlarla kaydedilir.
+
+[Müşteri görünümü](ekran-goruntuleri/menu.jpg) ve [Yönetim görünümü](ekran-goruntuleri/yonetim.jpg) yerel API ile alınmıştır.
+
+## Kurulum ve sınırlar
+
+Node.js 24.2 veya üzeri ile önce API, sonra ön yüz dizininde npm install ve npm run dev çalıştırın. http://localhost:5173/menu.html sayfasını açın. Vanilla JavaScript ve Vite kullanılır. Projede oturum ve yetki denetimi yoktur. Gerçek müşteri verisi girmeyin.
+
+Render ücretsiz servisi boşta kalınca uyuyabilir. İlk istek bu yüzden sürebilir. Geçici diskteki JSON değişiklikleri yeniden dağıtımda kaybolabilir. Kalıcı kayıt için veritabanı gerekir. API adresi tanımlanana kadar yayın salt okunur önizleme sunar.
