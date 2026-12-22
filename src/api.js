@@ -31,3 +31,13 @@ export function siparisOlustur(masaNo, kalemler) {
 export function siparisiGetir(id) {
   return istek("/api/siparisler/" + encodeURIComponent(id));
 }
+
+export function kaydiDegistir(kaynak, id, veri) {
+  const yol = "/api/" + kaynak + (id ? "/" + id : "");
+  if (!veri) return istek(yol, { method: "DELETE" });
+  return istek(yol, {
+    method: id ? "PUT" : "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(veri)
+  });
+}

@@ -103,3 +103,8 @@ export function baslat() {
   };
   yenile();
 }
+
+export function menuTazele() {
+  ekle = undefined;
+  return yenile();
+}
